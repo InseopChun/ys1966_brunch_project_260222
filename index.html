@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atelier Yongsan 1966 | Premium Table Order</title>
+    <meta name="description"
+        content="Established in 1966, Reborn in Yongsan. Experience the vintage European brunch atmosphere.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Main Navigation -->
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">Atelier 1966</div>
+        </div>
+        <div class="header-right">
+            <div class="lang-toggle">
+                <button id="lang-kr" class="active">KR</button>
+                <span class="divider">|</span>
+                <button id="lang-en">EN</button>
+            </div>
+            <div class="cart-trigger" id="cart-trigger">
+                <span class="cart-icon">🛒</span>
+                <span id="cart-count" class="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (MUJI Tone) -->
+    <section class="hero">
+        <div class="hero-text">
+            <h2 data-i18n="hero_title">오래된 건물이 주는 평온</h2>
+            <p data-i18n="hero_subtitle">정성을 담은 아침. 햇살이 비치는 테라스에서의 한 자락 여유.</p>
+        </div>
+    </section>
+
+    <!-- Menu Categories -->
+    <nav class="category-nav">
+        <button class="nav-btn active" data-category="all" data-i18n="cat_all">전체</button>
+        <button class="nav-btn" data-category="brunch" data-i18n="cat_brunch">브런치</button>
+        <button class="nav-btn" data-category="coffee" data-i18n="cat_coffee">커피 & 와인</button>
+    </nav>
+
+    <!-- Menu Grid -->
+    <main class="menu-container">
+        <div id="menu-grid" class="menu-grid">
+            <!-- Menu items will be injected by main.js -->
+        </div>
+    </main>
+
+    <!-- Cart Sidebar/Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 data-i18n="cart_title">주문 내역</h3>
+                <button class="close-btn">&times;</button>
+            </div>
+            <div id="cart-items" class="cart-items">
+                <!-- Cart items will be injected here -->
+            </div>
+            <div class="cart-footer">
+                <div class="table-input-group">
+                    <label for="table-no" data-i18n="table_label">테이블 번호</label>
+                    <input type="number" id="table-no" min="1" max="20" placeholder="e.g. 5" required>
+                </div>
+                <div class="total"><span data-i18n="total_label">총 결제금액:</span> <span id="cart-total">0</span>원</div>
+                <button id="checkout-btn" class="checkout-btn" data-i18n="checkout_btn">주문 전송</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
